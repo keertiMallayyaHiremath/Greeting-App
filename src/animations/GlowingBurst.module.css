@@ -1,0 +1,55 @@
+.root {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.burst,
+.burst2,
+.burst3 {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 140vmax;
+  height: 140vmax;
+  transform: translate(-50%, -50%) scale(0.65);
+  opacity: 0;
+  border-radius: 999px;
+  filter: blur(0px);
+  background: radial-gradient(circle at center, rgba(123, 97, 255, 0.30), transparent 55%);
+  animation: burst 1800ms ease-out both;
+}
+
+.burst2 {
+  background: radial-gradient(circle at center, rgba(46, 233, 182, 0.22), transparent 58%);
+  animation-delay: 70ms;
+}
+
+.burst3 {
+  background: radial-gradient(circle at center, rgba(255, 113, 161, 0.18), transparent 60%);
+  animation-delay: 140ms;
+}
+
+@keyframes burst {
+  0% {
+    transform: translate(-50%, -50%) scale(0.42);
+    opacity: 0.0;
+    filter: blur(2px);
+  }
+  18% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+    filter: blur(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .burst,
+  .burst2,
+  .burst3 {
+    animation-duration: 1ms;
+  }
+}

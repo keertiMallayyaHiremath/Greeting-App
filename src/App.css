@@ -1,0 +1,126 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  width: min(560px, 92vw);
+  text-align: center;
+  border-radius: 24px;
+  padding: 28px 22px;
+  background: rgba(18, 18, 25, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+}
+
+.header {
+  margin-bottom: 18px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.title {
+  margin: 10px 0 6px;
+  font-size: 40px;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+
+.subtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.form {
+  margin-top: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+.label {
+  font-weight: 650;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.92);
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.input:focus {
+  border-color: rgba(140, 161, 255, 0.85);
+  box-shadow: 0 0 0 4px rgba(123, 97, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.button {
+  margin-top: 4px;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(10, 10, 14, 0.96);
+  background: linear-gradient(135deg, #7b61ff, #2ee9b6);
+  box-shadow: 0 12px 30px rgba(123, 97, 255, 0.28);
+  transition: transform 120ms ease, filter 120ms ease, box-shadow 120ms ease;
+}
+
+.button:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 16px 38px rgba(123, 97, 255, 0.34);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.output {
+  margin-top: 16px;
+  min-height: 40px;
+  display: grid;
+  place-items: center;
+}
+
+.greeting {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.hint {
+  color: rgba(255, 255, 255, 0.64);
+}
